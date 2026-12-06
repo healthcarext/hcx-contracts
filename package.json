@@ -1,0 +1,22 @@
+{
+  "name": "hcx-contracts",
+  "version": "1.0.0",
+  "description": "Health Care X (HCX) token, vesting and presale claim contracts on Base",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network baseSepolia",
+    "deploy:mainnet": "hardhat run scripts/deploy.js --network base",
+    "load-presale:testnet": "hardhat run scripts/load-presale.js --network baseSepolia"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^18.0.10",
+    "hardhat": "^2.30.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1",
+    "solc": "^0.8.24"
+  }
+}

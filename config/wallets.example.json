@@ -1,0 +1,12 @@
+{
+  "_comment": "Copy this file to wallets.json and fill in the addresses. Use multi-signature wallets (for example Safe, safe.global) for every pool on mainnet. Leave a value empty on testnet to use your deployer address.",
+  "launchTime": "2028-01-15T00:00:00Z",
+  "ecosystem": "",
+  "liquidity": "",
+  "team": "",
+  "treasury": "",
+  "partnerships": "",
+  "private": "",
+  "marketing": "",
+  "presaleOwner": ""
+}
